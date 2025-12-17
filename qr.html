@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple QR Code</title>
+  <!-- QR library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body style="text-align:center; margin-top:50px;">
+
+  <h2>My QR Code</h2>
+
+  <div id="qrcode" style="margin-top:10% ; margin-left: 45%;"></div>
+
+  <script>
+    new QRCode(document.getElementById("qrcode"), {
+      text: "https://zenionix.com/",
+      width: 200,
+      height: 200
+    });
+  </script>
+
+</body>
+</html>
